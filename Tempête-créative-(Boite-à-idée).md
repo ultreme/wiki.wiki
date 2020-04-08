@@ -17,3 +17,8 @@ Ce document est un fourre-tout d’idées, directement inspiré des discussions 
 * Organiser une (grosse) soirée (après le confinement) avec des concerts et tout
 * Faire un album (audio + dessin + texte + rêve) de conclusion du confinement pour les nostalgique <3
 * Proposer à ceux qui veulent de rejoindre l'association Ultreme
+* Faire un générateur de complot
+* Faire un générateur de trucs et astuces
+* Faire un générateur de lettre de motivation
+* Faire un générateur de poèmes d’amour
+* Faire un générateur de JCVD
