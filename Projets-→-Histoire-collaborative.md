@@ -1,14 +1,14 @@
-## Présentation:
+## Présentation
 
 Une histoire collaborative écrite morceau par morceau, sur Discord.
 
-Rejoignez le channel #histoire-collaborative.
+Rejoignez le salon #histoire-collaborative.
 
-## Idées:
+## Idées
 
 * Editer un vrai livre
 
-## Texte en cours:
+## Texte en cours
 
 ```
 il était une fois...
@@ -94,4 +94,4 @@ vous révolter en 2023 car honnetement ca risque un jour de
 faire un buzz médiatique cette fameuse recette) Sinon j'aime bien me promener dans les forêts et admirer
 ```
 
-Retranscription jusqu’au lundi 31 mars: https://discordapp.com/channels/603596152667111454/690522056885796887/694132175418949632
+Retranscription jusqu’au lundi 31 mars : https://discordapp.com/channels/603596152667111454/690522056885796887/694132175418949632

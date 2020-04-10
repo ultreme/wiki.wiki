@@ -1,8 +1,8 @@
 ## Présentation
 
-Ce document est un fourre-tout d’idées, directement inspiré des discussions sur le channel “Tempête créative” du Discord.
+Ce document est un fourre-tout d’idées, directement inspiré des discussions sur le salon “Tempête créative” du Discord.
 
-## Exemples d'idées:
+## Exemples d'idées
 
 * Organiser des jeux olympiques (by @Stef) -> en cours
 * Générateur de proverbe africain (by @sassou) -> fait
