@@ -1,6 +1,6 @@
 ## Présentation
 
-**Statut :** en cours
+**Statut:** en cours
 
 L’idée est d’aller plus loin que le simple marathon et d’organiser nos jeux olympiques.
 
@@ -22,3 +22,24 @@ A la fin, il y a un vainqueur, une équipe qui gagne.
 * Défilés de mode
 * Faire participer des enfants ou nos parents
 * Se rapprocher du gymclub
+
+---
+
+## Saison 1
+
+* Quand: du samedi 11 avril 00:00 au dimanche 12 avril 16h.
+* Les équipes
+	* Equipe 1: @sassou @manfred @ligne de base @stef @porcherie @boubouille
+	* Equipe 2: @altorosa @fenetre @melq @a99 @gajeb @tibidou
+* Les épreuves
+    * Epreuve 1: le plus grand nombre de pompes, 1 série max, sans pause par personne de l'équipe
+    * Epreuve 2: saut en longueur de dentifrice, le joueur avec la plus longue distance fait gagner son équipe (attention, pas écolo!)
+    * Epreuve 3: le plus beau dessin (vote)
+    * Epreuve 4: le plus beau solo
+    * Epreuve 5: la plus belle reprise de Laurent Voulzy
+    * Epreuve 6: celui qui mange le plus de gratin
+    * Epreuve 7: la plus grande montagne de linge sale (en hauteur)
+    * Epreuve 8: le plus beau sourire
+    * Epreuve 9: la blague la plus drôle
+    * Epreuve 10: le plus beau complient
+    * Epreuve 11: la danse la plus stylée
