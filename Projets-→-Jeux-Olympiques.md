@@ -31,8 +31,12 @@ A la fin, il y a un vainqueur, une équipe qui gagne.
 
 * Quand: du samedi 11 avril 00:00 au dimanche 12 avril 16h.
 * Les équipes
-	* Equipe 1: @sassou @manfred @ligne de base @stef @porcherie @boubouille
-	* Equipe 2: @altorosa @fenetre @melq @a99 @gajeb @tibidou
+	* Equipe 1:
+      * **Les frisettes fougueuses**
+	  * Composition: @sassou @manfred @ligne de base @stef @porcherie @boubouille
+	* Equipe 2:
+	  * **Les bouclettes douces**
+	  * Composition: @altorosa @fenetre @melq @a99 @gajeb @tibidou
 * Les épreuves
     * Epreuve 1: le plus grand nombre de pompes, 1 série max, sans pause par personne de l'équipe
     * Epreuve 2: saut en longueur de dentifrice, le joueur avec la plus longue distance fait gagner son équipe (attention, pas écolo!)
