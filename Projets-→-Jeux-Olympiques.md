@@ -23,6 +23,7 @@ A la fin, il y a un vainqueur, une équipe qui gagne.
 * Faire participer des enfants ou nos parents
 * Se rapprocher du gymclub
 * L'équipe qui compte jusqu'au plus grand nombre (relais)
+* Concours de jouer une musique (la même pour tout le monde) à la flute à bec
 
 ---
 
