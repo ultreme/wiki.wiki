@@ -36,7 +36,7 @@ A la fin, il y a un vainqueur, une équipe qui gagne.
 	  * Composition: @sassou @manfred @ligne de base @stef @porcherie @boubouille
 	* Equipe 2:
 	  * **Les bouclettes douces**
-	  * Composition: @altorosa @fenetre @melq @a99 @gajeb @tibidou
+	  * Composition: @altorosa @fenetre @melq @a99 @gajeb @tibidou @pandark
 * Les épreuves
     * Epreuve 1: le plus grand nombre de pompes, 1 série max, sans pause par personne de l'équipe
     * Epreuve 2: saut en longueur de dentifrice, le joueur avec la plus longue distance fait gagner son équipe (attention, pas écolo!)
