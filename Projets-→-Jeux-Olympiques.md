@@ -22,6 +22,7 @@ A la fin, il y a un vainqueur, une équipe qui gagne.
 * Défilés de mode
 * Faire participer des enfants ou nos parents
 * Se rapprocher du gymclub
+* L'équipe qui compte jusqu'au plus grand nombre (relais)
 
 ---
 
