@@ -16,15 +16,6 @@ A la fin, il y a un vainqueur, une équipe qui gagne.
 
 **Valeurs bis :** Partage, amitié, respect
 
-## Boite à idées
-
-* Concours de dessins
-* Défilés de mode
-* Faire participer des enfants ou nos parents
-* Se rapprocher du gymclub
-* L'équipe qui compte jusqu'au plus grand nombre (relais)
-* Concours de jouer une musique (la même pour tout le monde) à la flute à bec
-
 ---
 
 ## Saison 1
@@ -50,3 +41,27 @@ A la fin, il y a un vainqueur, une équipe qui gagne.
     * Epreuve 9: la blague la plus drôle
     * Epreuve 10: le plus beau complient
     * Epreuve 11: la danse la plus stylée
+
+---
+
+## Boite à idées
+
+* Concours de dessins
+* Défilés de mode
+* Faire participer des enfants ou nos parents
+* Se rapprocher du gymclub
+* L'équipe qui compte jusqu'au plus grand nombre (relais)
+* Concours de jouer une musique (la même pour tout le monde) à la flute à bec
+* Partie d'échec
+* Concours de photo décontractée
+* La plus grosse bourde (involontaire)
+* Concours de rêve
+* Concours de Powerpoint (style)
+* Concours d'exposé
+* Concours de style / class (abitbol)
+* Concours de tuto makeup
+* Concours de YTP
+* Concours d'équilibre de frite à un des levels du calendrier
+* Concours de pierre-feuille-ciseau
+* Concours basés sur des hacks du Calendrier
+* Speed-run "partout" (calendrier)
