@@ -21,7 +21,7 @@ A la fin, il y a un vainqueur, une équipe qui gagne.
 ## Saison 1
 
 * Drive: https://drive.google.com/drive/u/0/folders/1W7KB-mhrw6J4gJ_tzsSpiClXudVhgYH6
-* Quand: du samedi 11 avril 00:00 au dimanche 12 avril 16h.
+* Quand: du samedi 11 avril 00:00 au dimanche 12 avril 16:00:59s.
 * Les équipes
 	* Equipe 1:
       * **Les frisettes fougueuses**
@@ -35,11 +35,11 @@ A la fin, il y a un vainqueur, une équipe qui gagne.
     * Epreuve 3: le plus beau dessin (vote)
     * Epreuve 4: le plus beau solo
     * Epreuve 5: la plus belle reprise de Laurent Voulzy
-    * Epreuve 6: celui qui mange le plus de gratin
+    * Epreuve 6: la personne qui mange le plus de gratin
     * Epreuve 7: la plus grande montagne de linge sale (en hauteur)
     * Epreuve 8: le plus beau sourire
     * Epreuve 9: la blague la plus drôle
-    * Epreuve 10: le plus beau complient
+    * Epreuve 10: le plus beau compliment
     * Epreuve 11: la danse la plus stylée
 
 ---
