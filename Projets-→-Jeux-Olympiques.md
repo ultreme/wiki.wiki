@@ -21,6 +21,7 @@ A la fin, il y a un vainqueur, une équipe qui gagne.
 ## Saison 1
 
 * Drive: https://drive.google.com/drive/u/0/folders/1W7KB-mhrw6J4gJ_tzsSpiClXudVhgYH6
+* Powerpoint de debrief: https://docs.google.com/presentation/d/1lWk5Nf7f1FXPwm7lkxTYwfTdVIQjACw2zfJI1oCQzRo/edit
 * Quand: du samedi 11 avril 00:00 au dimanche 12 avril 16:00:59s.
 * Les équipes
 	* Equipe 1:
@@ -45,6 +46,18 @@ A la fin, il y a un vainqueur, une équipe qui gagne.
 ---
 
 ## Boite à idées
+
+### Fonctionnement
+
+* + que 2 équipes, genre 3 ou 4
+* 5 joueurs minimum par équipe
+* sur 2 semaines
+* max 20 épreuves
+* aider les équipes à s'organiser pour qu'ils communiquent
+* trouver moyen pour que les gens upload eux-même leurs exploits
+* trouver moyen pour système de vote
+
+### Epreuves
 
 * Concours de dessins
 * Défilés de mode
