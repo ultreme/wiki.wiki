@@ -56,22 +56,22 @@ A la fin, il y a un vainqueur, une équipe qui gagne.
 * aider les équipes à s'organiser pour qu'ils communiquent
 * trouver moyen pour que les gens upload eux-même leurs exploits
 * trouver moyen pour système de vote
+* Se rapprocher du gymclub
 
 ### Epreuves
 
 * Concours de dessins
 * Défilés de mode
 * Faire participer des enfants ou nos parents
-* Se rapprocher du gymclub
 * L'équipe qui compte jusqu'au plus grand nombre (relais)
 * Concours de jouer une musique (la même pour tout le monde) à la flute à bec
-* Partie d'échec
+* Partie d'échec ou autre chose
 * Concours de photo décontractée
 * La plus grosse bourde (involontaire)
 * Concours de rêve
 * Concours de Powerpoint (style)
 * Concours d'exposé
-* Concours de style / class (abitbol)
+* Concours de style / classe (abitbol)
 * Concours de tuto makeup
 * Concours de YTP
 * Concours d'équilibre de frite à un des levels du calendrier
