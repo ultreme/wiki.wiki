@@ -76,6 +76,7 @@ A la fin, il y a un vainqueur, une équipe qui gagne.
   * ou juste les gens peuvent voter pour une personne basée sur toutes ses performances
 * Concours de tuto makeup
 * Concours de YTP
+* Écrire des sous-titres en français pour une vidéo étrangère
 * Concours d'équilibre de frite à un des levels du calendrier
 * Concours de pierre-feuille-ciseau
 * Concours basés sur des hacks du Calendrier
