@@ -72,6 +72,8 @@ A la fin, il y a un vainqueur, une équipe qui gagne.
 * Concours de Powerpoint (style)
 * Concours d'exposé
 * Concours de style / classe (abitbol)
+  * concours de photo/vide ?
+  * ou juste les gens peuvent voter pour une personne basée sur toutes ses performances
 * Concours de tuto makeup
 * Concours de YTP
 * Concours d'équilibre de frite à un des levels du calendrier
@@ -80,3 +82,8 @@ A la fin, il y a un vainqueur, une équipe qui gagne.
 * Speed-run "partout" (calendrier)
 * Du e-sport
 * concours de mot qui sonne bien (comme spatule) 
+* compétition de coloriage
+* compétition de wikipedia
+* compétition de street view
+* compétition de jeu de piste istockphoto
+* concours de pizza (la plus belle)
