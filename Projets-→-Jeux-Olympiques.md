@@ -84,6 +84,7 @@ A la fin, il y a un vainqueur, une équipe qui gagne.
 * concours de mot qui sonne bien (comme spatule) 
 * compétition de coloriage
 * compétition de wikipedia
-* compétition de street view
+* compétition de street view / google maps / geoguesser (soit concours de vitesse, soit concours de trouver un truc wtf)
 * compétition de jeu de piste istockphoto
 * concours de pizza (la plus belle)
+* concours de photo avec des règles, genre "plus belle photo de boite au lettre rouge"
