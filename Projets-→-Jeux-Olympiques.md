@@ -78,3 +78,5 @@ A la fin, il y a un vainqueur, une équipe qui gagne.
 * Concours de pierre-feuille-ciseau
 * Concours basés sur des hacks du Calendrier
 * Speed-run "partout" (calendrier)
+* Du e-sport
+* concours de mot qui sonne bien (comme spatule) 
