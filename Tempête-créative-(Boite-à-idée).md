@@ -22,3 +22,4 @@ Ce document est un fourre-tout d’idées, directement inspiré des discussions 
 * Faire un générateur de lettre de motivation
 * Faire un générateur de poèmes d’amour
 * Faire un générateur de JCVD
+* Faire un bot soundcloud pour regrouper nos univers
